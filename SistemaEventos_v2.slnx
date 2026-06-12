@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Domain/SistemaEventos.Domain.csproj" />
+  <Project Path="Application/SistemaEventos.Application.csproj" />
+  <Project Path="Infrastructure/SistemaEventos.Infrastructure.csproj" />
+  <Project Path="API/SistemaEventos.Server.csproj" />
+</Solution>
