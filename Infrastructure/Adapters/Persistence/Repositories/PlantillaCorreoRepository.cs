@@ -1,8 +1,8 @@
 using SistemaEventos.Application.Interfaces.Persistence;
 using SistemaEventos.Domain.Entities;
-using SistemaEventos.Infrastructure.Persistence;
+using SistemaEventos.Infrastructure.Adapters.Persistence;
 
-namespace SistemaEventos.Infrastructure.Persistence.Repositories;
+namespace SistemaEventos.Infrastructure.Adapters.Persistence.Repositories;
 
 public class PlantillaCorreoRepository : SqlRepositoryBase, IPlantillaCorreoRepository
 {

@@ -7,7 +7,7 @@ using Microsoft.IdentityModel.Tokens;
 using SistemaEventos.Application.Interfaces.Services;
 using SistemaEventos.Infrastructure.Configuration;
 
-namespace SistemaEventos.Infrastructure.Services;
+namespace SistemaEventos.Infrastructure.Adapters.Services;
 
 public class JwtTokenService : IJwtTokenService
 {

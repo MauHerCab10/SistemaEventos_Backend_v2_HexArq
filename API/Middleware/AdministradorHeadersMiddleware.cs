@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Authorization;
-using SistemaEventos.Application.Common.Models;
+using SistemaEventos.Domain.Common.Models;
 using SistemaEventos.Application.DTOs;
 using SistemaEventos.Application.Interfaces.Services;
 using SistemaEventos.Application.UseCases.Interfaces;

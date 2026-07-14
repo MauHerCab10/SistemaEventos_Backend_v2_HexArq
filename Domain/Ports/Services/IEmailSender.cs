@@ -1,4 +1,4 @@
-using SistemaEventos.Application.Common.Models;
+using SistemaEventos.Domain.Common.Models;
 
 namespace SistemaEventos.Application.Interfaces.Services;
 

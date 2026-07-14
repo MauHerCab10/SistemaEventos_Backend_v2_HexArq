@@ -1,7 +1,7 @@
 using System.Data;
 using Microsoft.Data.SqlClient;
 
-namespace SistemaEventos.Infrastructure.Persistence;
+namespace SistemaEventos.Infrastructure.Adapters.Persistence;
 
 public abstract class SqlRepositoryBase
 {

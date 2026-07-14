@@ -1,5 +1,5 @@
 using System.Text.RegularExpressions;
-using SistemaEventos.Application.Common.Models;
+using SistemaEventos.Domain.Common.Models;
 using SistemaEventos.Application.DTOs;
 using SistemaEventos.Application.Interfaces.Persistence;
 using SistemaEventos.Application.Interfaces.Services;

@@ -1,6 +1,6 @@
 using Microsoft.Data.SqlClient;
 
-namespace SistemaEventos.Infrastructure.Persistence;
+namespace SistemaEventos.Infrastructure.Adapters.Persistence;
 
 //Atributos en los q se guardan la Conexión y Transacción activas del flujo actual para que los diferentes repositorios las reutilicen
 public class SqlConnectionContext

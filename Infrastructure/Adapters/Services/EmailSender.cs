@@ -3,11 +3,11 @@ using MailKit.Security;
 using Microsoft.Extensions.Options;
 using MimeKit;
 using MimeKit.Text;
-using SistemaEventos.Application.Common.Models;
+using SistemaEventos.Domain.Common.Models;
 using SistemaEventos.Application.Interfaces.Services;
 using SistemaEventos.Infrastructure.Configuration;
 
-namespace SistemaEventos.Infrastructure.Services;
+namespace SistemaEventos.Infrastructure.Adapters.Services;
 
 public class EmailSender : IEmailSender
 {

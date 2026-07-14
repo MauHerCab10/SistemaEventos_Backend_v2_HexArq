@@ -2,10 +2,10 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using SistemaEventos.Application.Interfaces.Persistence;
 using SistemaEventos.Application.Interfaces.Services;
+using SistemaEventos.Infrastructure.Adapters.Persistence;
+using SistemaEventos.Infrastructure.Adapters.Persistence.Repositories;
+using SistemaEventos.Infrastructure.Adapters.Services;
 using SistemaEventos.Infrastructure.Configuration;
-using SistemaEventos.Infrastructure.Persistence;
-using SistemaEventos.Infrastructure.Persistence.Repositories;
-using SistemaEventos.Infrastructure.Services;
 
 namespace SistemaEventos.Infrastructure.DependencyInjection;
 

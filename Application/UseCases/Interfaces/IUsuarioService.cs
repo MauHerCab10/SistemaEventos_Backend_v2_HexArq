@@ -1,4 +1,4 @@
-using SistemaEventos.Application.Common.Models;
+using SistemaEventos.Domain.Common.Models;
 using SistemaEventos.Application.DTOs;
 
 namespace SistemaEventos.Application.UseCases.Interfaces;

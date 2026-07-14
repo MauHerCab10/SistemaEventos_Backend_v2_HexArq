@@ -1,4 +1,4 @@
-namespace SistemaEventos.Application.Common.Models;
+﻿namespace SistemaEventos.Domain.Common.Models;
 
 public class Respuesta<T>
 {

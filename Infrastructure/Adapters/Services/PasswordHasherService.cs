@@ -3,7 +3,7 @@ using System.Text;
 using Isopoh.Cryptography.Argon2;
 using SistemaEventos.Application.Interfaces.Services;
 
-namespace SistemaEventos.Infrastructure.Services;
+namespace SistemaEventos.Infrastructure.Adapters.Services;
 
 public class PasswordHasherService : IPasswordHasher
 {

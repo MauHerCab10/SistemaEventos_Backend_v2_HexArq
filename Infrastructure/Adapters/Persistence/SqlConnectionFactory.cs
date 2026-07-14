@@ -1,7 +1,7 @@
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.Configuration;
 
-namespace SistemaEventos.Infrastructure.Persistence;
+namespace SistemaEventos.Infrastructure.Adapters.Persistence;
 
 //Crea una nueva conexión SQL cuando todavía no existe una
 public class SqlConnectionFactory

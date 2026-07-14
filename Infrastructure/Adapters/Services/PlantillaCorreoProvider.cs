@@ -5,7 +5,7 @@ using SistemaEventos.Application.Interfaces.Services;
 using SistemaEventos.Domain.Entities;
 using SistemaEventos.Domain.Enums;
 
-namespace SistemaEventos.Infrastructure.Services;
+namespace SistemaEventos.Infrastructure.Adapters.Services;
 
 public class PlantillaCorreoProvider : IPlantillaCorreoProvider
 {
