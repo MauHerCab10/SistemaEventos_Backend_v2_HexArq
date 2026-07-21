@@ -62,7 +62,7 @@ public class UsuarioService : IUsuarioService
             var contrasenaValidada = _passwordHasher.VerificarContrasena(DTOUsuario.Contrasena, usuarioEncontrado.ContrasenaHash);
             if (!usuarioEncontrado.Confirmado && !usuarioEncontrado.Restablecer && !string.IsNullOrEmpty(usuarioEncontrado.ContrasenaHash))
             {
-                return Respuesta<UsuarioResponseDTO>.Fail($"Falta por confirmar su cuenta. Se envio un correo de solicitud de confirmacion a '{DTOUsuario.Email}'.");
+                return Respuesta<UsuarioResponseDTO>.Fail($"Falta por confirmar su cuenta. Se envió un correo de solicitud de confirmación a '{DTOUsuario.Email}'.");
             }
 
             if (usuarioEncontrado.Restablecer && !usuarioEncontrado.Confirmado && string.IsNullOrEmpty(usuarioEncontrado.ContrasenaHash))
@@ -256,6 +256,12 @@ public class UsuarioService : IUsuarioService
                 return Respuesta<UsuarioResponseDTO>.Fail("No se encontraron coincidencias con esas credenciales. Favor revisar los datos con los que esta intentando acceder al sistema.");
             }
 
+            var contrasenaValidada = _passwordHasher.VerificarContrasena(DTOUsuario.GoogleSub, usuarioEncontrado.ContrasenaHash);
+            if (!usuarioEncontrado.Confirmado && !usuarioEncontrado.Restablecer && !string.IsNullOrEmpty(usuarioEncontrado.ContrasenaHash))
+            {
+                return Respuesta<UsuarioResponseDTO>.Fail($"Falta por confirmar su cuenta. Se envió un correo de solicitud de confirmación a '{DTOUsuario.Email}'.");
+            }
+
             if (usuarioEncontrado.Restablecer && !usuarioEncontrado.Confirmado && string.IsNullOrEmpty(usuarioEncontrado.ContrasenaHash))
             {
                 return Respuesta<UsuarioResponseDTO>.Fail($"Se ha solicitado restablecer su cuenta. Favor revise la bandeja de su correo '{DTOUsuario.Email}'.");
@@ -285,7 +291,7 @@ public class UsuarioService : IUsuarioService
             var existeUsuario = await _usuarioRepository.ConsultarUsuarioPorEmail(DTOUsuario.Email, cancellationToken);
             if (existeUsuario is not null)
             {
-                return Respuesta<UsuarioResponseDTO>.Fail("El correo electronico proporcionado ya se encuentra registrado en el sistema. Por favor acceda con otra cuenta.");
+                return Respuesta<UsuarioResponseDTO>.Fail("El correo electrónico proporcionado ya se encuentra registrado en el sistema. Por favor acceda con otra cuenta.");
             }
 
             var fechaActual = _dateTimeProvider.ObtenerDateTimeActual();
