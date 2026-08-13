@@ -253,7 +253,7 @@ public class UsuarioService : IUsuarioService
             var usuarioEncontrado = await _usuarioRepository.ConsultarUsuarioPorEmail(DTOUsuario.Email, cancellationToken);
             if (usuarioEncontrado is null)
             {
-                return Respuesta<UsuarioResponseDTO>.Fail("No se encontraron coincidencias con esas credenciales. Favor revisar los datos con los que esta intentando acceder al sistema.");
+                return Respuesta<UsuarioResponseDTO>.Fail("No se encontraron coincidencias con esas credenciales. Favor revisar los datos con los que está intentando acceder al sistema.");
             }
 
             var contrasenaValidada = _passwordHasher.VerificarContrasena(DTOUsuario.GoogleSub, usuarioEncontrado.ContrasenaHash);
